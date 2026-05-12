@@ -1,5 +1,5 @@
 // monitoramento.js
-const temp = 95;
+const temp = 10000000;
 const LIMITE = 100;
 console.log(`Temperatura: ${temp}°C`);
 if (temp > LIMITE) {
